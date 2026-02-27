@@ -1,0 +1,72 @@
+body {
+    background-color: rgb(0, 0, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+section.head {
+    background-color: rgb(34, 33, 36);
+    width: 100%;
+    height: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap:20px;
+    padding:10px;
+    img {
+        height:30px;
+    }
+}
+
+section.container {
+    --ContainerBorder: 1px solid rgba(255, 255, 255, 0.111);
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    gap:30px;
+    width: 700px;
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: rgb(28, 28, 28);
+    border-left: var(--ContainerBorder);
+    border-right: var(--ContainerBorder);
+}
+
+section.navbar{
+    display: flex;
+    justify-content: center;
+    flex-grow: 1;
+    padding:10px;
+    choice{
+        flex:1;
+        cursor:pointer;
+    }
+}
+
+section.content{
+    flex-direction: column;
+    gap:30px !important;
+}
+
+section.cards {
+    display: flex;
+    flex-direction: row;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    gap:10px;
+    flex-basis: 0;
+    flex-grow: 0;
+}
+
+section.footer {
+    height:200px;
+    color: rgba(255, 255, 255, 0.58);
+    border-top: 1px solid rgba(255, 255, 255, 0.175);
+    padding:20px;
+    display: flex;
+    flex-direction: row;
+}
+
+div.copyright{
+    color: rgba(255, 255, 255, 0.304);
+    text-align: center;
+}
